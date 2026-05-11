@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Add Player</h2>
+
+<form method="POST" enctype="multipart/form-data">
+
+    <input type="text" name="name" placeholder="Player Name"><br><br>
+
+    <input type="text" name="team" placeholder="Team Name"><br><br>
+
+    <input type="file" name="photo"><br><br>
+
+    <button type="submit">Add Player</button>
+
+</form>
+
+{% endblock %}

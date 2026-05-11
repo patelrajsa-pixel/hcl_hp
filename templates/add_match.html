@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Add Match</h2>
+
+<form method="POST">
+
+    <input type="text" name="team1" placeholder="Team 1"><br><br>
+    <input type="text" name="team2" placeholder="Team 2"><br><br>
+    <input type="date" name="date"><br><br>
+
+    <button type="submit">Create Match</button>
+
+</form>
+
+{% endblock %}

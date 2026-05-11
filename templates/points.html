@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Points Table</h2>
+
+<table border="1">
+
+<tr>
+<th>Team</th>
+<th>Played</th>
+<th>Won</th>
+<th>Lost</th>
+<th>Points</th>
+</tr>
+
+{% for t in table %}
+<tr>
+<td>{{t[1]}}</td>
+<td>{{t[3]}}</td>
+<td>{{t[4]}}</td>
+<td>{{t[5]}}</td>
+<td>{{t[6]}}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+{% endblock %}

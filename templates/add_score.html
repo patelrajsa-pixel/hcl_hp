@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Add Score</h2>
+
+<form method="POST">
+
+    <input type="text" name="match_id" placeholder="Match ID"><br><br>
+
+    <input type="text" name="player" placeholder="Player Name"><br><br>
+
+    <input type="number" name="runs" placeholder="Runs"><br><br>
+
+    <input type="text" name="winner" placeholder="Winner Team"><br><br>
+
+    <button type="submit">Submit Score</button>
+
+</form>
+
+{% endblock %}

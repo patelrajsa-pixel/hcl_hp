@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Results</h2>
+
+{% for r in results %}
+<p>
+{{r[1]}} vs {{r[2]}} → Winner: {{r[6]}}
+</p>
+{% endfor %}
+
+{% endblock %}
